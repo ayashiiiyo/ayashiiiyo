@@ -1,127 +1,76 @@
-<!-- Header Banner -->
+<!-- Profile README for @ayashiiiyo -->
+
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Bell575/dat1/main/uploads/164b83-1760663565382.jpg" width="100%" alt="Abella's Banner">
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:17152B,50:493B70,100:9B78B8&text=ayashiiiyo&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=Backend%20Development%20%7C%20Bots%20%7C%20Automation&descAlignY=62&descSize=16" width="100%" alt="ayashiiiyo profile banner" />
+
+  <p>
+    <a href="https://github.com/ayashiiiyo">
+      <img src="https://komarev.com/ghpvc/?username=ayashiiiyo&style=flat-square&color=9B78B8&label=PROFILE+VIEWS" alt="Profile views" />
+    </a>
+    <a href="https://github.com/ayashiiiyo?tab=followers">
+      <img src="https://img.shields.io/github/followers/ayashiiiyo?style=flat-square&color=9B78B8&label=FOLLOWERS" alt="GitHub followers" />
+    </a>
+  </p>
+
+  <h3>Hi, welcome to my GitHub profile.</h3>
+  <p>Building useful things with code, learning continuously, and exploring backend development.</p>
 </div>
-
-<br />
-
-<!-- Animated Title -->
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&pause=1000&color=FF69B4&center=true&vCenter=true&width=600&height=60&lines=Hi+there!+I'm+Abella+👋;Abella+Putri+Ramadhani;Backend+Developer+in+Progress+🚀;Welcome+to+my+GitHub+Profile+💫" alt="Typing SVG" />
-  
-  <br />
-
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=17&color=FFC0CB&center=true&vCenter=true&width=450&height=40&lines=✨+Code.+Music.+Coffee.+✨;Learning+every+single+day+🌱;Backend+Enjoyer+%7C+Bot+Builder+🤖" alt="Subtitle Typing SVG"/>
-</div>
-
-<br />
-
-<!-- Badges Row -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Bell575&label=Profile+Views&color=FF69B4&style=for-the-badge" alt="Profile Views" />
-  &nbsp;
-  <img src="https://img.shields.io/github/followers/Bell575?label=Followers&style=for-the-badge&color=FF69B4&labelColor=1a1a2e" alt="Followers" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Status-Learning%20Hard-FFC0CB?style=for-the-badge&labelColor=1a1a2e" alt="Status" />
-</div>
-
-<br />
 
 ---
 
-## 🌸 About Me
+## About
 
-<img align="right" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="280" alt="Coding GIF" />
+- Focused on **backend development** with JavaScript and Node.js.
+- Interested in **WhatsApp bots, automation, and web scraping**.
+- Enjoys exploring APIs, improving code, and solving technical problems.
+- Based in **Indonesia**.
 
-```javascript
-const abella = {
-  name    : "Abella Putri Ramadhani",
-  role    : "Backend Developer in Progress",
-  focus   : ["Node.js", "Bots", "Automation"],
-  hobbies : ["Coding 💻", "Music 🎧", "Coffee ☕"],
-  motto   : "Learning every day, one line at a time ✨",
-  status  : "Always open to new adventures 🚀"
-};
-```
+## Tech Stack
 
-<br />
-
-- 👩‍💻 Currently deep-diving into **Node.js** & backend architecture
-- 🤖 Love building **bots & automation** tools that solve real problems
-- 🎧 Music + Code = My ultimate power combo
-- 🌱 Always learning, always growing
-- 💬 Happy to chat about what I'm building!
-- 📍 Indonesia 🇮🇩
-
-<br clear="right"/>
-
----
-
-## 🛠️ Tech Stack & Tools
+The technologies and tools I work with across my projects:
 
 <div align="center">
 
-**Languages & Runtime**
+**Language & Runtime**
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css&theme=dark&perline=4" />
-</a>
+<img src="https://skillicons.dev/icons?i=js,nodejs&theme=dark" alt="JavaScript and Node.js" />
 
-<br /><br />
+**Libraries & Frameworks**
 
-**Tools & Platforms**
+![Baileys](https://img.shields.io/badge/Baileys-WhatsApp%20Integration-65558F?style=flat-square)
+![Axios](https://img.shields.io/badge/Axios-HTTP%20Client-65558F?style=flat-square)
+![Cheerio](https://img.shields.io/badge/Cheerio-HTML%20Parsing-65558F?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-Browser%20Automation-65558F?style=flat-square)
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark&perline=4" />
-</a>
+**Tools & Environment**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Git, GitHub, VS Code, and Linux" />
+
+![FFmpeg](https://img.shields.io/badge/FFmpeg-Media%20Processing-65558F?style=flat-square)
+![Termux](https://img.shields.io/badge/Termux-Android%20Terminal-65558F?style=flat-square)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Overview
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bell575&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=c9d1d9&icon_color=FFC0CB&rank_icon=github" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bell575&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF69B4&text_color=c9d1d9&langs_count=6" width="49%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ayashiiiyo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=B99AE8&text_color=D8D5E2&icon_color=B99AE8" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayashiiiyo&layout=compact&hide_border=true&bg_color=0D1117&title_color=B99AE8&text_color=D8D5E2" height="165" alt="Most used languages" />
 </div>
 
-<br />
-
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Bell575&theme=tokyonight&hide_border=true&background=0D1117&ring=FF69B4&fire=FFC0CB&currStreakLabel=FF69B4&sideLabels=FFC0CB&dates=a8b2d1" width="70%" alt="GitHub Streak" />
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Bell575&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" alt="GitHub Trophies" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=ayashiiiyo&hide_border=true&background=0D1117&ring=B99AE8&fire=B99AE8&currStreakLabel=B99AE8&sideLabels=D8D5E2&dates=92909E" width="75%" alt="GitHub contribution streak" />
 </div>
 
 ---
 
-## 🌐 Let's Connect
+## Connect
 
 <div align="center">
-
-*"I'm always open to connect with fellow learners and creators!"*
-
-<br />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Bell575-FF69B4?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a2e)](https://github.com/Bell575)
-
-<!-- Tambahkan sosmed lainnya di sini, contoh:
-[![Instagram](https://img.shields.io/badge/Instagram-@username-FF69B4?style=for-the-badge&logo=instagram&logoColor=white&labelColor=1a1a2e)](https://instagram.com/username)
-[![Discord](https://img.shields.io/badge/Discord-username%231234-FF69B4?style=for-the-badge&logo=discord&logoColor=white&labelColor=1a1a2e)](https://discord.gg/)
--->
-
-</div>
-
----
-
-<!-- Footer -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer&text=Thanks+for+visiting!+✨&fontSize=24&fontColor=FFC0CB&fontAlignY=65" width="100%" alt="Footer Wave" />
+  <a href="https://github.com/ayashiiiyo">
+    <img src="https://img.shields.io/badge/GitHub-ayashiiiyo-65558F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
+  </a>
+  <p><sub>Thanks for stopping by. Have a great day!</sub></p>
 </div>
